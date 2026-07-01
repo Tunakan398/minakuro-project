@@ -1,0 +1,80 @@
+# ============================================
+# 秘密・個人情報（絶対にGitHubに上げない）
+# ============================================
+
+# 環境変数・APIキー・パスワード
+.env
+.env.*
+!.env.example
+*.secret
+secrets/
+private/
+
+# 認証情報・鍵ファイル
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+id_rsa
+id_rsa.pub
+*.credentials
+
+# パスワード・リカバリーコード
+*password*
+*recovery*
+*secret*
+*.token
+
+# ============================================
+# OS・エディタ（不要な自動生成ファイル）
+# ============================================
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# エディタ
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ============================================
+# 言語・ツール別（将来コードを追加したとき用）
+# ============================================
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env.local
+
+# ビルド成果物
+dist/
+build/
+out/
+*.log
+
+# ============================================
+# 大きなファイル・個人データ（必要に応じて追加）
+# ============================================
+
+# セーブデータ・個人CSVなど
+*.rpgsave
+# *.csv
